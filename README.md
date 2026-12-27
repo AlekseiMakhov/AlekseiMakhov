@@ -1,4 +1,4 @@
-**Full-stack software engineer and AI professional.** Vue on the web, Swift on the Mac, AI agents inside.
+**Software engineer and AI professional.** Vue on the web, Swift on the Mac, AI agents inside.
 
 <a href="https://myportion.app/en"><picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlekseiMakhov/AlekseiMakhov/main/assets/portion-phone-dark.svg"><source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/AlekseiMakhov/AlekseiMakhov/main/assets/portion-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AlekseiMakhov/AlekseiMakhov/main/assets/portion-dark.svg"><img src="https://raw.githubusercontent.com/AlekseiMakhov/AlekseiMakhov/main/assets/portion-light.svg" alt="Portion: healthy eating without counting calories, with four cheerful food characters from its site. App: Vue 3, TypeScript, Capacitor for iOS and Android. Server: Node.js, Hono, PostgreSQL, Cloudflare. AI: Gemini reads meal photos and voice, gives advice. myportion.app"></picture></a>
 
